@@ -10,7 +10,7 @@ The only requirement is that you need to have VSCode with Platformio extension i
 1. Pull the repository and library dependencies
 
 ```
-    git clone --recursive git@github.com:atomic14/esp32-ereader.git
+    git clone --recursive https://github.com/atomic14/diy-esp32-epub-reader.git
 ```
 
 2. Upload some books in the file system (using platformio Terminal)
@@ -33,4 +33,5 @@ This WiKi is a work in progress I just wanted to start it making a very short in
 ### Related research
 
 [ED047TC2 epaper from Lilygo](https://github.com/martinberlin/cale-idf/wiki/Model-parallel-ED047TC1.h) A short analysis of this epaper and the initial research to make the touch component ([@martinberlin](https://github.com/martinberlin))
-    
+
+[DIY-ePub reader repository](https://github.com/atomic14/diy-esp32-epub-reader)
