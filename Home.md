@@ -18,7 +18,7 @@ The only requirement is that you need to have VSCode with Platformio extension i
     pio run -t uploadfs
 ```
 
-3. Hit build icon
+3. Hit the build icon
 
 ```
    pio run
