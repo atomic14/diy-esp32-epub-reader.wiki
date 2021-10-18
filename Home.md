@@ -5,16 +5,21 @@ Welcome to the diy-esp32-epub-reader wiki!
 The only requirement is that you need to have VSCode with Platformio extension installed.
 1. Pull the repository and library dependencies
 
-     git clone --recursive git@github.com:atomic14/esp32-ereader.git
+```
+    git clone --recursive git@github.com:atomic14/esp32-ereader.git
+```
 
 2. Upload some books in the file system (using platformio Terminal)
 
-     pio run -t uploadfs
+```
+    pio run -t uploadfs
+```
 
 3. Hit build icon
 
-     pio run
-
+```
+   pio run
+```
 Note that to use SPIFFs a preprocessor define needs to be added to plaformio.ini 
 
     -D USE_SPIFFS
