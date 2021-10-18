@@ -7,7 +7,7 @@
 
 ## Product description and internal GPIOs
 
-This 4.7-inch version continues the low-power design, the sleep mode current is about 170uA without touch, and two optional battery modes are designed on the back. A 6 pin touch screen interface is reserved as an optional accessory to facilitate your application.
+This 4.7-inch version has a low-power design, the sleep mode current is about 170uA without touch, and two optional battery modes are designed on the back. A 6 pin touch screen interface is reserved as an optional accessory to facilitate your application.
 
 There are 5 buttons reserved on the side, 3 of which are custom buttons, which can define functions flexibly. One is the reset button.
 
