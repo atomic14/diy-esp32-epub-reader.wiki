@@ -1,8 +1,7 @@
 ## Hardware requirements
 
 * [Lilygo EPD47 Epaper esp32-wrover](https://www.aliexpress.com/item/1005002006058892.html) this is the easiest way to try this out.
-* [EPDiy PCB](https://github.com/vroland/epdiy/tree/master/hardware) and one of the supported parallel epapers. This option is still not tested till end of October 2021.
-
+* [EPDiy PCB](https://github.com/vroland/epdiy/tree/master/hardware) and one of the supported parallel epapers. This option will be tested at the end of October 2021.
 
 ## Easy steps to build it
 
