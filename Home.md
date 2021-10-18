@@ -33,5 +33,3 @@ This WiKi is a work in progress I just wanted to start it making a very short in
 ### Related research
 
 [ED047TC2 epaper from Lilygo](https://github.com/martinberlin/cale-idf/wiki/Model-parallel-ED047TC1.h) A short analysis of this epaper and the initial research to make the touch component ([@martinberlin](https://github.com/martinberlin))
-
-[DIY-ePub reader repository](https://github.com/atomic14/diy-esp32-epub-reader)
