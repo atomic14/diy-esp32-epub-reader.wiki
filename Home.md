@@ -32,3 +32,7 @@ This WiKi is a work in progress I just wanted to start it making a very short in
 ### Related research
 
 [ED047TC2 epaper from Lilygo](https://github.com/martinberlin/cale-idf/wiki/Model-parallel-ED047TC1.h) A short analysis of this epaper and the initial research to make the touch component ([@martinberlin](https://github.com/martinberlin))
+
+[TinyXML2](https://leethomason.github.io/tinyxml2) is the library we use to parse the ePub xhtml content.
+
+[C++ unordered maps](https://en.cppreference.com/w/cpp/header/unordered_map) are used to parse the entities that are not replaced by TinyXML2. The list is editable and it's on the _lib/Epub/RubbishHtmlParser_ directory.
