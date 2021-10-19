@@ -1,6 +1,6 @@
 * Size: **960 * 540** 4.7"  16 levels of gray
 * [Aliexpress product link](https://www.aliexpress.com/item/1005002006058892.html)
-* Epaper model: ED047C2 / touch controller: [L58](https://github.com/Xinyuan-LilyGO/LilyGo-EPD47/files/6059098/L58.V1.0.pdf) (PDF is in Chinese) Note: Touch is optional and should be purchased separately
+* Epaper model: ED047TC1 / touch controller: [L58](https://github.com/Xinyuan-LilyGO/LilyGo-EPD47/files/6059098/L58.V1.0.pdf) (PDF is in Chinese) Note: Touch is optional and should be purchased separately. Note: We use the ED047TC2 Waveform here in EPDiy since it makes the contrast better.
 * [LilyGo EPD47 Schematics](https://github.com/Xinyuan-LilyGO/LilyGo-EPD47/blob/master/schematic/LilyGo-EPD47.pdf)
 * Dimensions: 11.4 * 6.3 CM (About 4 mm height including epaper)
 * Communication protocol: Parallel with 8 data lines
