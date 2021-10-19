@@ -5,7 +5,7 @@ In order to run the CI tests open a Terminal window in Platformio and run:
 
     pio test -e native
 
-There is also a GitHub action that tests will run whenever we push to the repository so in each merge request there's a section "All checks have passed" if you expand that out you can see the workflow that was run:
+There is also a GitHub action that makes a test run whenever we push to the repository. That way, in each merge request there's a section "All checks have passed", if you expand that out you can see the workflow that was run:
 
    .github/workflows/build-test-on-push.yml
 
