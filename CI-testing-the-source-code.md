@@ -1,6 +1,6 @@
 ## Unit testing finds problems early in the development cycle. 
 
-Continuous integration testing also helps finding errors that you may generate when creating new features. However even if it's all green before merging it's recommended to do a full test flashing the feature/branch in the device, and to test the new feature but also navigating all other parts of the application, to make sure that the new feature does not break any existing functionality.
+Continuous integration testing also helps finding errors that you may generate when creating new features. However even if it's all green before merging it's recommended to do a full test flashing the feature/branch in the device. And then to test the new feature but also all other parts of the application, to ensure the new feature does not break any existing functionality.
 In order to run the CI tests open a Terminal window in Platformio and run:
 
     pio test -e native
