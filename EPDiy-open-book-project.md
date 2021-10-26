@@ -11,6 +11,7 @@ I will go through this way and update this with the relevant information. Once t
 * A 3.7 volt Lithium Ion battery. 2000 or 3500 mAh should be enough to get your device long days running.
 * 3 simple push buttons (From free GPIOs and connected with a resistance pull-up to 3.3 V)
 * 1 On/Off switch (Optional)
+* A supported 8 data lines parallel epaper (>=800x600 better but any resolution will do)
 
 That's all hardware requirements. The free GPIOs we used to test are referenced in [platformio.ini](https://github.com/atomic14/diy-esp32-epub-reader/blob/main/platformio.ini) (environment: epdiy)
 I've used like you can see on the picture an open format since I want to test another einks with my only EPDiy board. But is possible also to design a closed case that looks more compact.
