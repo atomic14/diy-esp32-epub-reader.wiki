@@ -1,7 +1,7 @@
 ![epdiy-open-book](https://user-images.githubusercontent.com/2692928/138875957-53f58df8-ce8f-46f6-b5ed-a12371e4b852.jpg)
 _EPDiy PCB V6 with an 800x600 eink display_
 
-EPDiy is a project I discovered on Hackaday some months ago and it really blow up my mind. I never though you could control parallel epapers this way using I2S protocol in display mode. 
+EPDiy is a project I discovered on Hackaday some months ago and it really blow up my mind. I never though you could control parallel epapers this way using [I2S protocol in LCD master transmitting mode](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/i2s.html). 
 But there it is working for [many supported epapers](https://github.com/vroland/epdiy).
 
 The complex part is to order and build a EPDiy PCB something that requires a bit of experience in electronic manufacturing. Because many providers like JLC and others will deliver most of the things already mounted, but I heard that part of them have to be soldered by hand. And that dealing with this surface mounted components requires some skills to get it to work.
