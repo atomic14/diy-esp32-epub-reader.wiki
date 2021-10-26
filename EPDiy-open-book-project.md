@@ -1,0 +1,16 @@
+![epdiy-open-book](https://user-images.githubusercontent.com/2692928/138875957-53f58df8-ce8f-46f6-b5ed-a12371e4b852.jpg)
+_EPDiy PCB V6 with an 800x600 eink display_
+
+EPDiy is a project I discovered on Hackaday some months ago and it really blow up my mind. I never though you could control parallel epapers this way using I2S protocol in display mode. 
+But there it is working for [many supported epapers](https://github.com/vroland/epdiy).
+
+The complex part is to order and build a EPDiy PCB something that requires a bit of experience in electronic manufacturing. Because many providers like JLC and others will deliver most of the things already mounted, but I heard that part of them have to be soldered by hand. And that dealing with this surface mounted components requires some skills to get it to work.
+
+I will go through this way and update this with the relevant information. Once the EPDiy PCB is working and you select what epaper you want to use then building your own Epub reader using this repository is quite straight-forward. You need:
+
+* A 3.7 volt Lithium Ion battery. 2000 or 3500 mAh should be enough to get your device long days running.
+* 3 simple push buttons (From free GPIOs and connected with a resistance pull-up to 3.3 V)
+* 1 On/Off switch (Optional)
+
+That's all hardware requirements. The free GPIOs we used to test are referenced in [platformio.ini](https://github.com/atomic14/diy-esp32-epub-reader/blob/main/platformio.ini) (environment: epdiy)
+I've used like you can see on the picture an open format since I want to test another einks with my only EPDiy board. But is possible also to design a closed case that looks more compact.
