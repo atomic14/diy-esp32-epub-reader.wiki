@@ -1,11 +1,12 @@
 ## Hardware requirements
 
 * [Lilygo EPD47 Epaper esp32-wrover](https://www.aliexpress.com/item/1005002006058892.html) this is the easiest way to try this out.
-* [EPDiy PCB](https://github.com/vroland/epdiy/tree/master/hardware) and one of the supported parallel epapers. This option will be tested at the end of October 2021.
+* [EPDiy PCB](https://github.com/vroland/epdiy/tree/master/hardware) and one of the supported parallel epapers. This option was tested in October 2021 with the [Open book project](EPDiy-open-book-project). It's already merged in main branch and can be build selecting the **epdiy** environment in Platformio.
 
 ## Easy steps to build it
 
 The only requirement is that you need to have VSCode with Platformio extension installed.
+
 1. Pull the repository and library dependencies
 
 ```
@@ -28,6 +29,16 @@ Note that to use SPIFFs a preprocessor define needs to be added to plaformio.ini
     -D USE_SPIFFS
 
 This WiKi is a work in progress I just wanted to start it making a very short introduction on how to build it.
+
+### Roadmap
+
+**2021, October** preparations to add also support for the [M5 epaper module](https://shop.m5stack.com/collections/low-power/products/m5paper-esp32-development-kit-v1-1-960x540-4-7-eink-display-235-ppi) (*) **M5**
+**2021, 4th week Oct** support for all the EPDiy board supported epapers. First project to test it is the [Open book project](EPDiy-open-book-project)
+**2021, 1st week Oct** @martinberlin who writes this lines joins the team adding the L58 touch support for LilyGo EPD47
+**2021, 2nd week Sep** @atomic14 publishes the first version adding a microSD to the EPD47
+**2021, Aug** @atomic14 starts with the challenge to make an ESP32 reader with parallel epaper support using the EPDiy component
+
+(*) M5 epaper uses IT8951 that sits between ESP32 and the epaper. A different way than EPDiy where ESP32 talks directly to 8 data lines paralell epaper.
 
 ### Related research
 
