@@ -8,7 +8,7 @@ The complex part is to order and build a EPDiy PCB something that requires a bit
 
 I will go through this way and update this with the relevant information. Once the EPDiy PCB is working and you select what epaper you want to use then building your own Epub reader using this repository is quite straight-forward. You need:
 
-* A 3.7 volt Lithium Ion battery. 2000 or 3500 mAh should be enough to get your device long days running.
+* A 3.7 volt Lithium Ion battery. 2000 or 3000 mAh should be enough to get your device long days running.
 * 3 simple push buttons (From free GPIOs and connected with a resistance pull-up to 3.3 V)
 * 1 On/Off switch (Optional)
 * A supported 8 data lines parallel epaper (>=800x600 better but any resolution will do)
