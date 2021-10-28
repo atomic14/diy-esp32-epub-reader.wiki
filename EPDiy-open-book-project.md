@@ -15,3 +15,11 @@ I will go through this way and update this with the relevant information. Once t
 
 That's all hardware requirements. The free GPIOs we used to test are referenced in [platformio.ini](https://github.com/atomic14/diy-esp32-epub-reader/blob/main/platformio.ini) (environment: epdiy)
 I've used like you can see on the picture an open format since I want to test another einks with my only EPDiy board. But is possible also to design a closed case that looks more compact.
+
+### Where to buy the ebook epaper displays
+
+I buy them mostly from Aliexpress. But be aware that it's kind of lottery. You never really know if the epaper is new, refurbished or it was collected from some factory garbage.
+Be careful to select one of the [EPDiy supported einks](https://github.com/vroland/epdiy#join-the-discussion). And take care with the extras announced. As an example the epaper shown in the picture above was announced as "New 6 inch epaper with touch ED060XC5(LF)" and it does not have touch.
+That simple FPC cable it's just a front light. There are mostly no specifications, so you got no clue what voltage it needs to turn on the LEDs. After much testing I discovered that [sending the frontlight](https://twitter.com/martinfasani/status/1452250444722581506) 15 volt with a 220 Ohm resistance it works out so the 5 LEDs should be in parallel and each consumes aprox. 2.7 v.
+Did a reclaim in Aliexpress and got back half of the 40 dollars spent. Buy the cheapest ones!
+As you can see is a bit of luck so the less to loose the better.
