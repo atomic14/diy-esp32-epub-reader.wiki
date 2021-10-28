@@ -2,6 +2,7 @@
 
 * [Lilygo EPD47 Epaper esp32-wrover](https://www.aliexpress.com/item/1005002006058892.html) this is the easiest way to try this out.
 * [EPDiy PCB](https://github.com/vroland/epdiy/tree/master/hardware) and one of the supported parallel epapers. This option was tested in October 2021 with the [Open book project](EPDiy-open-book-project). It's already merged in main branch and can be build selecting the **epdiy** environment in Platformio.
+* **M5 epaper** is coming soon and pending to be merged by @atomic14
 
 ## Easy steps to build it
 
@@ -18,6 +19,8 @@ The only requirement is that you need to have VSCode with Platformio extension i
 ```
     pio run -t uploadfs
 ```
+
+The epub files should be placed in the [data folder](https://github.com/atomic14/diy-esp32-epub-reader/tree/main/data)
 
 3. Hit the build icon
 
