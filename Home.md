@@ -20,7 +20,7 @@ The only requirement is that you need to have VSCode with Platformio extension i
     pio run -t uploadfs
 ```
 
- . . The epub files should be placed in the [data folder](https://github.com/atomic14/diy-esp32-epub-reader/tree/main/data)
+ . . . . The epub files should be placed in the [data folder](https://github.com/atomic14/diy-esp32-epub-reader/tree/main/data)
 
 3. Hit the build icon
 
