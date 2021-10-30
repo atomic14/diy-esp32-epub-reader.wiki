@@ -63,7 +63,7 @@ private:
   // I2C related for IO expander PCA9555
   static const int EPDIY_PCA9555_ADDR = 0x20;
   
-  // This 2 where shameless copied from pca9555.c epdiy driven:
+  // This 2 where shameless copied from pca9555.c epdiy component:
   esp_err_t i2c_master_read_slave(i2c_port_t i2c_num, uint8_t* data_rd, size_t size, int reg);
 
   uint8_t pca9555_read_input(i2c_port_t port, int high_port);
