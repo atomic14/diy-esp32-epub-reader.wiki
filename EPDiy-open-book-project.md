@@ -1,4 +1,4 @@
-partner![epdiy-open-book](https://user-images.githubusercontent.com/2692928/138875957-53f58df8-ce8f-46f6-b5ed-a12371e4b852.jpg)
+![epdiy-open-book](https://user-images.githubusercontent.com/2692928/138875957-53f58df8-ce8f-46f6-b5ed-a12371e4b852.jpg)
 _EPDiy PCB V6 with a 6" eink display_
 
 EPDiy is a project I discovered on Hackaday some months ago and it really blow up my mind. I never though you could control parallel epapers this way using [I2S protocol in LCD master transmitting mode](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/i2s.html). 
