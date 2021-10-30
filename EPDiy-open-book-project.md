@@ -1,4 +1,4 @@
-![epdiy-open-book](https://user-images.githubusercontent.com/2692928/138875957-53f58df8-ce8f-46f6-b5ed-a12371e4b852.jpg)
+partner![epdiy-open-book](https://user-images.githubusercontent.com/2692928/138875957-53f58df8-ce8f-46f6-b5ed-a12371e4b852.jpg)
 _EPDiy PCB V6 with a 6" eink display_
 
 EPDiy is a project I discovered on Hackaday some months ago and it really blow up my mind. I never though you could control parallel epapers this way using [I2S protocol in LCD master transmitting mode](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/i2s.html). 
@@ -90,9 +90,6 @@ public:
       gpio_num_t gpio_select,
       int active_level,
       ActionCallback_t on_action);
-  bool did_wake_from_deep_sleep();
-  UIAction get_deep_sleep_action();
-  void setup_deep_sleep();
 }; 
 ```
 
@@ -169,6 +166,8 @@ uint8_t ButtonControls::pca9555_read_input(i2c_port_t i2c_port, int high_port) {
 	return r_data[0];
 }
 ```
+
+[Preview full code update to implement this in my pull request #63](https://github.com/atomic14/diy-esp32-epub-reader/pull/63/files)
 
 ### What you can't do using PCA9555 IO expander
 
