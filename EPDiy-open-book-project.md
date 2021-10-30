@@ -101,9 +101,6 @@ public:
 ```c
 #include "ButtonControlsEpdiyV6.h"
 
-extern const uint8_t ulp_main_bin_start[] asm("_binary_ulp_main_bin_start");
-extern const uint8_t ulp_main_bin_end[] asm("_binary_ulp_main_bin_end");
-
 ButtonControls::ButtonControls(
     gpio_num_t gpio_down,
     gpio_num_t gpio_select,
