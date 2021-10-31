@@ -31,6 +31,7 @@ After using 8 data lines plus other GPIOs to drive the parallel epaper display t
 > A 16 bits of General Purpose parallel. Input/Output (GPIO) expansion using I2C-bus. The PCA9555 consists of two 8-bit Configuration (Input or Output selection); Input, Output and Polarity Inversion (active HIGH or active LOW operation) registers. The system controller can enable the I/Os as either inputs or outputs by writing to the I/O configuration bits. More info and [datasheet in nxp.com](https://www.nxp.com/products/interfaces/ic-spi-serial-interface-devices/ic-general-purpose-i-o/16-bit-ic-bus-and-smbus-i-o-port-with-interrupt:PCA9555)
 
 ![PCA9555 in EPDiy V6](https://user-images.githubusercontent.com/2692928/139333047-80adf1cd-9279-4094-8196-8eace1934202.png)
+_Note: Button is marked in P07 but is moved to use first 2 bits P0 & P1 in current version_
 
 The PCA9555 has also an Interrupt PIN that is called CFG_INTR. This output is LOW when one of the 16 IOs updates his state so you can proceed and read using I2C what is it's value. For this test we connect the IO7 with a 10K pull-up resistance to 3.3 volt and the push Button will connect it to GND.
 
