@@ -167,6 +167,7 @@ uint8_t ButtonControls::pca9555_read_input(i2c_port_t i2c_port, int high_port) {
 ```
 
 [Preview full code update to implement this in my pull request #63](https://github.com/atomic14/diy-esp32-epub-reader/pull/63/files)
+IMPORTANT: Even if the buttons are active when high they should be pulled down with a 10K resistance to Ground. Otherwise they are super sensible and they will get pressed state with any noise.
 
 ### What you can't do using PCA9555 IO expander
 
