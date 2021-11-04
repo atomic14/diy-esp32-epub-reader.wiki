@@ -35,7 +35,7 @@ _Note: Button is marked in IO7 but is moved to use first 2 bits IO0 & IO1 in cur
 
 The PCA9555 has also an Interrupt PIN that is called CFG_INTR. This output is LOW when one of the 16 IOs updates his state so you can proceed and read using I2C what is it's value. For this test we connect the IO0 & IO1 with a 10K pull-up resistance to 3.3 volt and each push Button will connect it to GND.
 
-Basically the [upper bits of the 8-port IO expander is used internally by the EPDiy controller](https://github.com/vroland/epdiy/blob/master/src/epd_driver/config_reg_v6.h#L10) and the other one is exposed in the PCB letting you use for your own Firmware. We use it in the open book project to read the buttons since it's an ePub reader and we don't need speed.
+Basically the [upper bits of the 8-port IO expander is used internally by the EPDiy controller](https://github.com/vroland/epdiy/blob/master/src/epd_driver/config_reg_v6.h#L10) and the other one is exposed in the PCB letting you use them for your own Firmware. We use it in the open book project to read the buttons since it's an ePub reader and we don't need speed.
 Reading the buttons is quite easy and has the benefit that you don't need debouncing. In this examples below we are going to expose how we are using this in your Firmware for the Epub reader. To resume it in a sentence: Instead of reading the button states with GPIO interrupts we are going to start a Task in core 1 and loop until we detect PCA's CFG_INTR in a low state. Then we proceed to read our button state using I2C read. This two functions where taken from EPDiy's own pca9555.c implementation.
 
 **Example from our C++ implementation: ButtonControlsEpdiyV6.h**
