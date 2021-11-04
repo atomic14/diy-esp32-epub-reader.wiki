@@ -6,7 +6,7 @@ But there it is working for [many supported epapers](https://github.com/vroland/
 
 The complex part is to order and build a EPDiy PCB something that requires a bit of experience in electronic manufacturing. Because many providers like JLC and others will deliver most of the things already mounted, but I heard that part of them have to be soldered by hand. And that dealing with this surface mounted components requires some skills to get it to work.
 
-I will go through this way and update this with the relevant information. Once the EPDiy PCB is working and you select what epaper you want to use then building your own Epub reader using this repository is quite straight-forward. You need:
+I do also this soon and update this Wiki with the relevant information. Once the EPDiy PCB is working and you select what epaper you want to use then building your own Epub reader using this repository is quite straight-forward. You need:
 
 * A 3.7 volt Lithium Ion battery. 2000 or 3000 mAh should be enough to get your device long days running.
 * 3 simple push buttons (From free GPIOs and connected with a resistance 3.3 volt)
