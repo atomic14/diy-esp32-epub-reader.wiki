@@ -14,22 +14,27 @@ The only requirement is that you need to have VSCode with Platformio extension i
     git clone --recursive https://github.com/atomic14/diy-esp32-epub-reader.git
 ```
 
-2. Upload some books in the file system (using platformio Terminal)
+2. Select the platform io environment you want to build (M5Paper, LilyGo, epdiy)
+
+3. If you're using SPIFFS for storage (works on all devices) Upload some books in the file system (using platformio Terminal)
 
 ```
     pio run -t uploadfs
 ```
 
- . . . . The epub files should be placed in the [data folder](https://github.com/atomic14/diy-esp32-epub-reader/tree/main/data)
+The epub files should be placed in the [data folder](https://github.com/atomic14/diy-esp32-epub-reader/tree/main/data)
 
 3. Hit the build icon
 
 ```
    pio run
 ```
-Note that to use SPIFFs a preprocessor define needs to be added to plaformio.ini 
+
+Note that to use SPIFFs a preprocessor define needs to be added to plaformio.ini if you want to use SPIFFS
 
     -D USE_SPIFFS
+
+If you're using an SD Card then just copy the epub books into the root folder of the card.
 
 This WiKi is a work in progress I just wanted to start it making a very short introduction on how to build it.
 
