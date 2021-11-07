@@ -1,9 +1,8 @@
 ## Hardware requirements
 
-* [Lilygo EPD47 Epaper esp32-wrover](https://www.aliexpress.com/item/1005002006058892.html) this is the easiest way to try this out.
-* [EPDiy PCB](https://github.com/vroland/epdiy/tree/master/hardware) and one of the supported parallel epapers. This option was tested in October 2021 with the [Open book project](EPDiy-open-book-project). It's already merged in main branch and can be built selecting the **epdiy** environment in Platformio.
+* [M5Paper](https://www.aliexpress.com/item/1005003298238165.html) or [Lilygo EPD47 Epaper esp32-wrover](https://www.aliexpress.com/item/1005002006058892.html) are the easiest way to try this out.
+* [EPDiy PCB](https://github.com/vroland/epdiy/tree/master/hardware) and one of the supported parallel epapers. This option was tested in October 2021 with the [Open book project](EPDiy-open-book-project). It's already merged into main branch and can be built selecting the **epdiy** environment in Platformio.
 Open issues labeled with [epdiy v6](https://github.com/atomic14/diy-esp32-epub-reader/labels/epdiy%20v6)
-* **M5 epaper** is also supported in platformio.ini and a preview video is coming soon.
 
 ## Easy steps to build it
 
@@ -36,6 +35,7 @@ This WiKi is a work in progress I just wanted to start it making a very short in
 
 ### Roadmap
 
+* **2021, November** M5 Paper support added
 * **2021, October** preparations to add also support for the [M5 epaper module](https://shop.m5stack.com/collections/low-power/products/m5paper-esp32-development-kit-v1-1-960x540-4-7-eink-display-235-ppi) (*) **M5**
 * **2021, 4th week Oct** support for all the EPDiy board supported epapers. First project to test it is the [Open book project](EPDiy-open-book-project)
 * **2021, 1st week Oct** @martinberlin who writes this lines joins the team adding the L58 touch support for LilyGo EPD47
