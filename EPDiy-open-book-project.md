@@ -167,9 +167,23 @@ uint8_t ButtonControls::pca9555_read_input(i2c_port_t i2c_port, int high_port) {
 ```
 
 [Preview full code update to implement this in my pull request #63](https://github.com/atomic14/diy-esp32-epub-reader/pull/63/files)
-IMPORTANT: Even if the buttons are active when high they should be pulled down with a 10K resistance to Ground. Otherwise they are super sensible and they will get pressed state with any noise.
+IMPORTANT: Even if the buttons are active when high they should be pulled down with a 10K resistance to Ground. Otherwise they are super sensible and they will get pressed state with any noise. In this example UP and DOWN buttons are read by I2C and SELECT connected directly to a GPIO but of course it could be any configuration just changing the Firmware minimally.
 
 ### What you can't do using PCA9555 IO expander
 
 At the moment I didn't found a way to "hook" into EPDiy V6 own instantiation in order to use this. Meaning you will have to implement the I2C read functions in your side of the Firmware. It would be nice that you could add your own callback function somehow, so the PCA9555 management stays in the side of EPDiy and it's easier to use it from your Firmware side (As the IO expander is really a functional part of the epaper controller but also offers outside functionality)
 It's also to my knowledge, powered off when EPDiy is in this state or in deepsleep mode, so you won't be able to read the CFG_INTR using the ultra low power processor to wake up in the ESP32.
+
+### Using an SD Card to read bigger ePubs
+
+An example that works using free GPIOs after using I2C to read 2 buttons is presented here below. Provided you use one of this 3.3v SD card readers that come already with the pull-up resistances in place, you only have to assign this 4 IOs in platformio.ini epdiy environment to get the card working:
+
+```
+  ; IMPORTANT: If this parameter is commented then it defaults to use SD Card
+  ;-D USE_SPIFFS
+  ; setup the pins for the SDCard
+  -DSD_CARD_PIN_NUM_MISO=GPIO_NUM_36
+  -DSD_CARD_PIN_NUM_MOSI=GPIO_NUM_0
+  -DSD_CARD_PIN_NUM_CLK=GPIO_NUM_13
+  -DSD_CARD_PIN_NUM_CS=GPIO_NUM_14
+```
