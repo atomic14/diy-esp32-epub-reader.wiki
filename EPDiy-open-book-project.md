@@ -176,6 +176,8 @@ It's also to my knowledge, powered off when EPDiy is in this state or in deepsle
 
 ### Using an SD Card to read bigger ePubs
 
+![sd-card](https://user-images.githubusercontent.com/2692928/140701658-94c33927-cc41-49f3-b084-61721deda5ba.png)
+
 An example that works using free GPIOs after using I2C to read 2 buttons is presented here below. Provided you use one of this 3.3v SD card readers that come already with the pull-up resistances in place, you only have to assign this 4 IOs in platformio.ini epdiy environment to get the card working:
 
 ```
