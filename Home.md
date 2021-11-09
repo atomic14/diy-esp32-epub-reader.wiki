@@ -38,6 +38,12 @@ If you're using an SD Card then just copy the epub books into the root folder of
 
 This WiKi is a work in progress I just wanted to start it making a very short introduction on how to build it.
 
+### Common issues when building
+
+The ESP-IDF version should be >= 4.3.0 corresponding at the moment of writing this lines to Espressif 32 v. 3.3.2 in Platformio -> Platforms -> Embedded
+
+If you have an earlier version make sure to update it to the last one. Then hit the Clean button (Trash can icon) and build the project again.
+
 ### Roadmap
 
 * **2021, November** M5 Paper support added
