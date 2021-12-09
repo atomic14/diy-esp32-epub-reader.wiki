@@ -46,6 +46,7 @@ If you have an earlier version make sure to update it to the last one. Then hit 
 
 ### Roadmap
 
+* **2021, December** support for Russian language added. Better handling of C++ vector exceptions. Focused in reducing the EPub reader restarting due to errors
 * **2021, November** M5 Paper support added
 * **2021, October** preparations to add also support for the [M5 epaper module](https://shop.m5stack.com/collections/low-power/products/m5paper-esp32-development-kit-v1-1-960x540-4-7-eink-display-235-ppi) (*) **M5**
 * **2021, 4th week Oct** support for all the EPDiy board supported epapers. First project to test it is the [Open book project](EPDiy-open-book-project)
