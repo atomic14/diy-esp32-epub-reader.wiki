@@ -1,1 +1,1 @@
-[diy-esp32-epub-reader](https://github.com/atomic14/diy-esp32-epub-reader) wiki v. 1.0 [Hackaday EPub reader page](https://hackaday.io/project/181938-diy-epub-reader)
+[diy-esp32-epub-reader](https://github.com/atomic14/diy-esp32-epub-reader) wiki v. 1.0 [Hackaday EPub reader page](https://hackaday.io/project/181938-diy-epub-reader) | [Project Chat-room](https://hackaday.io/messages/room/299747)
